@@ -9,7 +9,7 @@
 <br/>
 
 <!-- ═══════════════ SOCIAL LINKS ═══════════════ -->
-<a href="https://linkedin.com/in/tanisha-badgujar"><img src="https://img.shields.io/badge/-Tanisha_Badgujar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/tanisha-badgujar-00b251299"><img src="https://img.shields.io/badge/-Tanisha_Badgujar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 &ensp;
 <a href="mailto:tanisha.c.badgujar@gmail.com"><img src="https://img.shields.io/badge/-tanisha.c.badgujar-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 &ensp;
@@ -306,7 +306,7 @@
 
 <br/>
 
-<a href="https://linkedin.com/in/tanisha-badgujar"><img src="https://img.shields.io/badge/💼_Let's_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/tanisha-badgujar-00b251299"><img src="https://img.shields.io/badge/💼_Let's_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 &ensp;
 <a href="mailto:tanisha.c.badgujar@gmail.com"><img src="https://img.shields.io/badge/📬_Drop_Me_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
